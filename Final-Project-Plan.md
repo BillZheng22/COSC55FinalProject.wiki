@@ -17,12 +17,12 @@ This document outlines the detailed plan for deploying the cloud infrastructure 
 
 2. System Components Overview
 The environment will include the following AWS resources:
-> EC2 Instances: For hosting the PKI management system and other applications.
-> S3 Buckets: For securely storing certificates and logs.
-> VPC and Subnets: To create isolated and secure networking environments.
-> Security Groups: To manage inbound and outbound traffic rules.
-> IAM Roles: For managing access control to AWS resources.
-> RDS (Optional): For storing data related to certificate management.
+EC2 Instances: For hosting the PKI management system and other applications.
+S3 Buckets: For securely storing certificates and logs.
+VPC and Subnets: To create isolated and secure networking environments.
+Security Groups: To manage inbound and outbound traffic rules.
+IAM Roles: For managing access control to AWS resources.
+RDS (Optional): For storing data related to certificate management.
 
 3. Creation and Use of AMI Templates
 Objective: Utilize Amazon Machine Images (AMIs) to streamline the deployment of EC2 instances for PKI management and other related services.
