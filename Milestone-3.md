@@ -1,0 +1,2 @@
+Everything is on this doc linked because adding screenshots is difficult on here. Approved by Professor Goldstein.
+[https://docs.google.com/document/d/1HoL2SdSJdSFPKv3bluPJ02UtFTUApUcigo2D-6Rhkxw/edit?usp=sharing](https://docs.google.com/document/d/1HoL2SdSJdSFPKv3bluPJ02UtFTUApUcigo2D-6Rhkxw/edit?usp=sharing)
